@@ -1,0 +1,75 @@
+Microsoft Windows [Version 10.0.26300.9818]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Users\samarth\OneDrive\Desktop\week 4>python rayls_bridge_trace.py
+==========================================================================
+Rayls bridge trace | read-only | 28 Nov 2026 09:09 UTC
+==========================================================================
+Rayls RPC: chain id 72957  block 15,368,090
+
+STEP 1  Who can mint USDC.e on Rayls?
+  token: 0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001
+  name Bridged USDC (Stargate) | decimals 6 | totalSupply 26,042.928754
+  owner(): 0x44143b3de2f977b92c054c6f32fdbd3b3cb74120
+  owner is: contract (7,197 bytes), not a Safe or timelock by interface
+  owner.endpoint(): not exposed
+  owner.token():    not exposed
+  owner.peers(30101 = Ethereum): not exposed / not set
+  USDT0.s owner(): 0x44143b3de2f977b92c054c6f32fdbd3b3cb74120   same owner as USDC.e: True
+  WETH owner(): 0x44143b3de2f977b92c054c6f32fdbd3b3cb74120   same owner as USDC.e: True
+
+STEP 2  Every USDC.e transfer, from the Rayls explorer: mints (from 0x0), burns (to 0x0)
+    page 14: 697 transfers so far
+  transfers read: 697   (explorer says: see token page)
+  mints :  186   total 885,969.950698
+  burns :  111   total 859,927.021944
+  minted - burned = 26,042.928754   vs totalSupply 26,042.928754   match: True
+  oldest 5 transfers:
+    block 2153218  0x0000000000.. -> 0xf4Ce30CF7d..  2.000000  tx 0xc62d4a1767f6dcf44b4fcd6a897ae1c4628b131351dd51f687d897e6f87fbe14
+    block 2168930  0x0000000000.. -> 0x6e47f84084..  1.000000  tx 0xea1f472343f4f7e17c65138c7916ce3d9e1bb267b25e5354fd83356a86adfad6
+    block 2198945  0x0000000000.. -> 0x71AF09966C..  1.000000  tx 0x8325c060e711694a0e01e7e0ee6bdb09f721180ae41743aee233231f18fddd61
+    block 2199063  0x0000000000.. -> 0x5e6e4f234c..  0.010000  tx 0x8a5f964c6f82944d575b3dc6344f5d63b3d752d6e87c3e8bdb7e4a49cb9ca8e3
+    block 2199111  0x5e6e4f234c.. -> 0xD4d9F3f737..  0.010000  tx 0x21308a5985e2f9bb99a2a505cf6641fd70b1b4a1b83d708ff4c33d553a481463
+  burned from (contracts): {'0x74c9f2b00581F1B11AA7ff05aa9F608B7389De67': 'StargateOFTUSDC'}
+  minted to  (contracts): {'0x5D1C636aB61782BEb04cC685922F0197758a81Aa': 'USDrSwapComposer', '0x4d43c47A9716fC36bcBf21429a30ae89AF2e8e8B': None, '0x3974060039aBdD345aE629203B0E97e9cA0e52B6': None, '0xfD248EC9CF424C688e4109D6f6Bf94fB829c943B': None, '0x0e301bEEF8daaD28f8e38D9fce09112b78fE3161': None, '0xf4Ce30CF7dE7eE63EA3c8bf77058fDFE7Cd9cAF4': None, '0x6e47f840847940FC47e1C9Ab3BE333eBCc63D69E': None, '0xe56ba0F718186f33F79E33c917b7DB6a432262A3': None, '0x89a6c920d68CF9f0D1344ea68dbD4d44c210CD8F': None, '0x609a90Fcca59d243b653f015dc4D9D50e2fC1A6D': None, '0xA0B56398207604DA1e29DDa838B4eB81373b3276': None, '0x5860C71edC123308602d0F1698b7e9652ca70cB5': None, '0xe1623857376C7399594b71699B1469daAb8fbd03': None, '0x93900b7A8e71e07dc053de5193FB3111ee888454': None, '0x9ffae218B2259ae13303C0aeD4F7dA4fF8231fe0': None, '0xC7E33057e72A5331E9EcbdD8159995dE6c78f554': None, '0x5e6e4f234c7Ad525700fcF5B7862589950589ed5': None, '0x71AF09966CBED4434ccA97c40Fa38B8083548B95': None}
+  latest mint tx: 0xe03e084080f7a4df1df65d94a594e5c0eab6888a817911d8a86631822e699ddd  1.000000
+  latest burn tx: 0xbc47129b0316b100fd8e0eda88f0478556deed88959862d6160c3874874d7038  500.000000
+
+STEP 2b  USDC.e is a Circle-style FiatToken: minting is done by approved minters, set by masterMinter
+  masterMinter(): 0x44143b3de2f977b92c054c6f32fdbd3b3cb74120
+  paused(): False
+  masterMinter is: contract (7,197 bytes), not a Safe or timelock by interface
+  0x74c9f2b00581F1B11AA7ff05aa9F608B7389De67  (StargateOFTUSDC)  isMinter: True   allowance: unlimited
+  0x44143b3de2f977b92c054c6f32fdbd3b3cb74120  (masterMinter())  isMinter: False   allowance: 0.000000
+
+STEP 3  Escrow: USDC.e locked vs USDr issued (Rayls side)
+  USDC.e held by escrow 0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2: 25,872.947099
+  USDr totalSupply (gas token 0x0000000000000000000000000000000000000400): 24,881.985728
+  escrow.withdrawableSurplus(): 990.961372
+  escrow.minterBurner(): 0x07e17e17e17e17e17e17e17e17e17e17e17e17e6  (contract (122 bytes), not a Safe or timelock by interface)
+  USDC.e supply 26,042.928754  -  escrow 25,872.947099  =  169.981655 USDC.e outside the escrow
+  escrow USDC.e - USDr supply = 990.961371
+
+STEP 4  Who holds USDC.e (Rayls explorer API, Blockscout)
+  holders: 17   transfers: 697
+    0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2  25,872.947099  (99.35% of supply)
+    0x3974060039aBdD345aE629203B0E97e9cA0e52B6  101.537999  (0.39% of supply)
+    0xfD248EC9CF424C688e4109D6f6Bf94fB829c943B  28.470946  (0.11% of supply)
+    0xe0Ad8C699Ee0A9F8000a18307F677746f2Caa43B  12.461993  (0.05% of supply)
+    0xA0B56398207604DA1e29DDa838B4eB81373b3276  10.000000  (0.04% of supply)
+    0xe56ba0F718186f33F79E33c917b7DB6a432262A3  5.000000  (0.02% of supply)
+    0xC7E33057e72A5331E9EcbdD8159995dE6c78f554  5.000000  (0.02% of supply)
+    0x6e47f840847940FC47e1C9Ab3BE333eBCc63D69E  2.000000  (0.01% of supply)
+
+STEP 5  Ethereum side: USDC held by the pool the research names
+  pool 0xc026395860Db2d07ee33e05fE50ed7bD583189C7  contract code: yes
+  pool.token(): 0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48
+  USDC held by the pool: 45,272,513.251520
+  Rayls USDC.e supply:   26,042.928754
+  NOTE: the pool is shared with other chains. Its balance cannot be split per chain from balances alone.
+
+==========================================================================
+Saved all values to C:\Users\samarth\OneDrive\Desktop\week 4\bridge_trace_evidence.json
+==========================================================================
+
+C:\Users\samarth\OneDrive\Desktop\week 4>

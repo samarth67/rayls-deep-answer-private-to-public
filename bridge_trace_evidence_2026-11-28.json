@@ -1,0 +1,157 @@
+{
+  "run_utc": "28 Nov 2026 09:09 UTC",
+  "steps": {
+    "1": {
+      "address": "0x9001dbe4D68d36ab87923A2a9Dfb0c745fd25001",
+      "has_code": true,
+      "totalSupply": 26042.928754,
+      "owner": "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120",
+      "owner_kind": "contract (7,197 bytes), not a Safe or timelock by interface",
+      "code_bytes": 7197,
+      "owner_endpoint": null,
+      "owner_token": null,
+      "owner_peer_ethereum": null,
+      "USDT0.s_owner": "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120",
+      "WETH_owner": "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120"
+    },
+    "2": {
+      "transfers": 697,
+      "mints": 186,
+      "burns": 111,
+      "minted": 885969.950698,
+      "burned": 859927.021944,
+      "net_equals_supply": true,
+      "burners": {
+        "0x74c9f2b00581F1B11AA7ff05aa9F608B7389De67": "StargateOFTUSDC"
+      },
+      "mint_recipients": {
+        "0x5D1C636aB61782BEb04cC685922F0197758a81Aa": "USDrSwapComposer",
+        "0x4d43c47A9716fC36bcBf21429a30ae89AF2e8e8B": null,
+        "0x3974060039aBdD345aE629203B0E97e9cA0e52B6": null,
+        "0xfD248EC9CF424C688e4109D6f6Bf94fB829c943B": null,
+        "0x0e301bEEF8daaD28f8e38D9fce09112b78fE3161": null,
+        "0xf4Ce30CF7dE7eE63EA3c8bf77058fDFE7Cd9cAF4": null,
+        "0x6e47f840847940FC47e1C9Ab3BE333eBCc63D69E": null,
+        "0xe56ba0F718186f33F79E33c917b7DB6a432262A3": null,
+        "0x89a6c920d68CF9f0D1344ea68dbD4d44c210CD8F": null,
+        "0x609a90Fcca59d243b653f015dc4D9D50e2fC1A6D": null,
+        "0xA0B56398207604DA1e29DDa838B4eB81373b3276": null,
+        "0x5860C71edC123308602d0F1698b7e9652ca70cB5": null,
+        "0xe1623857376C7399594b71699B1469daAb8fbd03": null,
+        "0x93900b7A8e71e07dc053de5193FB3111ee888454": null,
+        "0x9ffae218B2259ae13303C0aeD4F7dA4fF8231fe0": null,
+        "0xC7E33057e72A5331E9EcbdD8159995dE6c78f554": null,
+        "0x5e6e4f234c7Ad525700fcF5B7862589950589ed5": null,
+        "0x71AF09966CBED4434ccA97c40Fa38B8083548B95": null
+      },
+      "latest_mint_tx": "0xe03e084080f7a4df1df65d94a594e5c0eab6888a817911d8a86631822e699ddd",
+      "latest_burn_tx": "0xbc47129b0316b100fd8e0eda88f0478556deed88959862d6160c3874874d7038",
+      "oldest": [
+        {
+          "block": 2153218,
+          "tx": "0xc62d4a1767f6dcf44b4fcd6a897ae1c4628b131351dd51f687d897e6f87fbe14",
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0xf4Ce30CF7dE7eE63EA3c8bf77058fDFE7Cd9cAF4",
+          "amount": 2.0
+        },
+        {
+          "block": 2168930,
+          "tx": "0xea1f472343f4f7e17c65138c7916ce3d9e1bb267b25e5354fd83356a86adfad6",
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0x6e47f840847940FC47e1C9Ab3BE333eBCc63D69E",
+          "amount": 1.0
+        },
+        {
+          "block": 2198945,
+          "tx": "0x8325c060e711694a0e01e7e0ee6bdb09f721180ae41743aee233231f18fddd61",
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0x71AF09966CBED4434ccA97c40Fa38B8083548B95",
+          "amount": 1.0
+        },
+        {
+          "block": 2199063,
+          "tx": "0x8a5f964c6f82944d575b3dc6344f5d63b3d752d6e87c3e8bdb7e4a49cb9ca8e3",
+          "from": "0x0000000000000000000000000000000000000000",
+          "to": "0x5e6e4f234c7Ad525700fcF5B7862589950589ed5",
+          "amount": 0.01
+        },
+        {
+          "block": 2199111,
+          "tx": "0x21308a5985e2f9bb99a2a505cf6641fd70b1b4a1b83d708ff4c33d553a481463",
+          "from": "0x5e6e4f234c7Ad525700fcF5B7862589950589ed5",
+          "to": "0xD4d9F3f737eb3c4FeeFFEd511b64655Fb956F911",
+          "amount": 0.01
+        }
+      ]
+    },
+    "2b": {
+      "masterMinter": "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120",
+      "paused": false,
+      "minters": {
+        "0x74c9f2b00581F1B11AA7ff05aa9F608B7389De67": {
+          "name": "StargateOFTUSDC",
+          "isMinter": true,
+          "allowance": "unlimited"
+        },
+        "0x44143b3de2f977b92c054c6f32fdbd3b3cb74120": {
+          "name": "masterMinter()",
+          "isMinter": false,
+          "allowance": "0.000000"
+        }
+      },
+      "masterMinter_kind": "contract (7,197 bytes), not a Safe or timelock by interface"
+    },
+    "3": {
+      "escrow_usdc_e": 25872.947099,
+      "usdr_supply": 24881.9857279335,
+      "withdrawableSurplus": 990961372,
+      "minterBurner": "0x07e17e17e17e17e17e17e17e17e17e17e17e17e6",
+      "minterBurner_kind": "contract (122 bytes), not a Safe or timelock by interface",
+      "usdc_e_outside_escrow": 169.981655
+    },
+    "4": {
+      "holders": "17",
+      "transfers": "697",
+      "top": [
+        {
+          "address": "0xD19A5e28FEd41FA289E92Ae61B9Bc5BD883DB0D2",
+          "value": 25872.947099
+        },
+        {
+          "address": "0x3974060039aBdD345aE629203B0E97e9cA0e52B6",
+          "value": 101.537999
+        },
+        {
+          "address": "0xfD248EC9CF424C688e4109D6f6Bf94fB829c943B",
+          "value": 28.470946
+        },
+        {
+          "address": "0xe0Ad8C699Ee0A9F8000a18307F677746f2Caa43B",
+          "value": 12.461993
+        },
+        {
+          "address": "0xA0B56398207604DA1e29DDa838B4eB81373b3276",
+          "value": 10.0
+        },
+        {
+          "address": "0xe56ba0F718186f33F79E33c917b7DB6a432262A3",
+          "value": 5.0
+        },
+        {
+          "address": "0xC7E33057e72A5331E9EcbdD8159995dE6c78f554",
+          "value": 5.0
+        },
+        {
+          "address": "0x6e47f840847940FC47e1C9Ab3BE333eBCc63D69E",
+          "value": 2.0
+        }
+      ]
+    },
+    "5": {
+      "pool_usdc": 45272513.25152,
+      "pool_token": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "rayls_usdc_e_supply": 26042.928754
+    }
+  },
+  "rayls_block": 15368090
+}
